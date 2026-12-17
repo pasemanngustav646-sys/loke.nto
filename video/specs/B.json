@@ -1,0 +1,134 @@
+{
+ "music": {
+  "prog": [
+   [
+    53,
+    60,
+    65,
+    69,
+    72
+   ],
+   [
+    52,
+    60,
+    64,
+    67,
+    72
+   ],
+   [
+    50,
+    57,
+    62,
+    65,
+    69
+   ],
+   [
+    46,
+    58,
+    62,
+    65,
+    70
+   ]
+  ],
+  "bpm": 100,
+  "seed": 23
+ },
+ "lines": [
+  {
+   "id": "a1",
+   "text": "So kommt dein Betrieb in drei Schritten ins Internet.",
+   "gap": 0.6
+  },
+  {
+   "id": "b1",
+   "text": "Erstens: Ein kurzes Gespräch, ungefähr zwanzig Minuten.",
+   "gap": 0.45
+  },
+  {
+   "id": "b2",
+   "text": "Zweitens: Nach einer Woche siehst du deinen Entwurf. Kostenlos.",
+   "gap": 0.45
+  },
+  {
+   "id": "b3",
+   "text": "Drittens: In rund vierzehn Tagen bist du online, mit Google-Profil.",
+   "gap": 0.6
+  },
+  {
+   "id": "c1",
+   "text": "Du kümmerst dich um deinen Betrieb. Wir uns um deine Webseite.",
+   "gap": 0.6
+  },
+  {
+   "id": "d1",
+   "reuse": "reuse_d1.wav",
+   "text": "Lokento.",
+   "gap": 0.3
+  },
+  {
+   "id": "d2",
+   "reuse": "reuse_d2.wav",
+   "text": "Sichere dir deinen kostenlosen Entwurf: auf lokento.de.",
+   "gap": 0
+  }
+ ],
+ "scenes": [
+  {
+   "type": "title",
+   "lines": [
+    "a1"
+   ],
+   "h": [
+    "In *3 Schritten* ins Internet.",
+    "a1"
+   ],
+   "sub": "Ohne Technik-Stress."
+  },
+  {
+   "type": "steps",
+   "lines": [
+    "b1",
+    "b2",
+    "b3"
+   ],
+   "h": "So läuft's:",
+   "items": [
+    [
+     "1",
+     "20 Minuten Gespräch",
+     "b1"
+    ],
+    [
+     "2",
+     "Entwurf nach 1 Woche – kostenlos",
+     "b2"
+    ],
+    [
+     "3",
+     "Online in rund 14 Tagen",
+     "b3"
+    ]
+   ]
+  },
+  {
+   "type": "title",
+   "lines": [
+    "c1"
+   ],
+   "h": [
+    "Du kümmerst dich um deinen Betrieb. *Wir uns um deine Webseite.*",
+    "c1"
+   ]
+  },
+  {
+   "type": "end",
+   "lines": [
+    "d1",
+    "d2"
+   ],
+   "cta1": "Starte mit",
+   "cta2": "deinem Entwurf!",
+   "tag": "Webseiten für Betriebe vor Ort."
+  }
+ ]
+}

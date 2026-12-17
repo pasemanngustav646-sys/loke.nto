@@ -1,0 +1,160 @@
+{
+ "music": {
+  "prog": [
+   [
+    50,
+    57,
+    62,
+    65,
+    69
+   ],
+   [
+    46,
+    58,
+    62,
+    65,
+    69
+   ],
+   [
+    53,
+    60,
+    65,
+    69,
+    72
+   ],
+   [
+    48,
+    60,
+    64,
+    67,
+    72
+   ]
+  ],
+  "bpm": 98,
+  "seed": 51
+ },
+ "lines": [
+  {
+   "id": "a1",
+   "text": "Kennst du das? Jeden Tag die gleichen Fragen.",
+   "gap": 0.35
+  },
+  {
+   "id": "a2",
+   "voice": "kun",
+   "text": "Habt ihr heute offen?",
+   "gap": 0.35
+  },
+  {
+   "id": "a3",
+   "voice": "kun",
+   "text": "Wo seid ihr eigentlich genau?",
+   "gap": 0.35
+  },
+  {
+   "id": "a4",
+   "voice": "kun",
+   "text": "Kann man bei euch auch online einen Termin buchen?",
+   "gap": 0.6
+  },
+  {
+   "id": "b1",
+   "text": "Eine gute Webseite beantwortet das, bevor jemand fragen muss.",
+   "gap": 0.35
+  },
+  {
+   "id": "b2",
+   "text": "Öffnungszeiten, Anfahrt, Termin: alles mit einem Tipp.",
+   "gap": 0.6
+  },
+  {
+   "id": "d1",
+   "reuse": "reuse_d1.wav",
+   "text": "Lokento.",
+   "gap": 0.3
+  },
+  {
+   "id": "d2",
+   "reuse": "reuse_d2.wav",
+   "text": "Sichere dir deinen kostenlosen Entwurf: auf lokento.de.",
+   "gap": 0
+  }
+ ],
+ "scenes": [
+  {
+   "type": "chat",
+   "lines": [
+    "a1",
+    "a2",
+    "a3",
+    "a4"
+   ],
+   "h": [
+    "Jeden Tag die *gleichen Fragen.*",
+    "a1"
+   ],
+   "name": "Kundin",
+   "bubbles": [
+    [
+     "Habt ihr heute offen? 🙂",
+     "a2"
+    ],
+    [
+     "Wo seid ihr eigentlich genau?",
+     "a3"
+    ],
+    [
+     "Kann man bei euch auch online einen Termin buchen?",
+     "a4"
+    ]
+   ]
+  },
+  {
+   "type": "title",
+   "lines": [
+    "b1"
+   ],
+   "h": [
+    "Deine Webseite *beantwortet das* – bevor jemand fragt.",
+    "b1"
+   ]
+  },
+  {
+   "type": "list",
+   "lines": [
+    "b2"
+   ],
+   "h": [
+    "Alles mit einem Tipp:",
+    "b2"
+   ],
+   "items": [
+    [
+     "Öffnungszeiten",
+     "b2",
+     0.0
+    ],
+    [
+     "Anfahrt & Route",
+     "b2",
+     0.3
+    ],
+    [
+     "Termin buchen",
+     "b2",
+     0.6
+    ]
+   ]
+  },
+  {
+   "type": "end",
+   "lines": [
+    "d1",
+    "d2"
+   ],
+   "cta1": "Weniger Fragen,",
+   "cta2": "mehr Kunden!",
+   "tag": "Webseiten für Betriebe vor Ort."
+  }
+ ]
+}

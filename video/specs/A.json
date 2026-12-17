@@ -1,0 +1,167 @@
+{
+ "music": {
+  "prog": [
+   [
+    57,
+    64,
+    67,
+    72,
+    76
+   ],
+   [
+    53,
+    60,
+    65,
+    69,
+    72
+   ],
+   [
+    48,
+    55,
+    60,
+    64,
+    67
+   ],
+   [
+    55,
+    62,
+    67,
+    71,
+    74
+   ]
+  ],
+  "bpm": 96,
+  "seed": 11
+ },
+ "lines": [
+  {
+   "id": "a1",
+   "text": "Stell dir vor, jemand sucht genau jetzt nach einem Friseur in deiner Nähe.",
+   "gap": 0.35
+  },
+  {
+   "id": "a2",
+   "text": "Und dein Salon? Taucht gar nicht auf.",
+   "gap": 0.5
+  },
+  {
+   "id": "a3",
+   "text": "Also bucht er bei der Konkurrenz.",
+   "gap": 0.6
+  },
+  {
+   "id": "b1",
+   "text": "Das muss nicht sein.",
+   "gap": 0.3
+  },
+  {
+   "id": "b2",
+   "text": "Wir bauen dir eine Webseite und richten dein Google-Profil ein.",
+   "gap": 0.3
+  },
+  {
+   "id": "b3",
+   "text": "Damit Kunden dich finden, und nicht die anderen.",
+   "gap": 0.6
+  },
+  {
+   "id": "c1",
+   "text": "Den ersten Entwurf bekommst du kostenlos.",
+   "gap": 0.6
+  },
+  {
+   "id": "d1",
+   "reuse": "reuse_d1.wav",
+   "text": "Lokento.",
+   "gap": 0.3
+  },
+  {
+   "id": "d2",
+   "reuse": "reuse_d2.wav",
+   "text": "Sichere dir deinen kostenlosen Entwurf: auf lokento.de.",
+   "gap": 0
+  }
+ ],
+ "scenes": [
+  {
+   "type": "phone",
+   "lines": [
+    "a1",
+    "a2",
+    "a3"
+   ],
+   "heads": [
+    [
+     "Jemand sucht *genau jetzt* nach dir.",
+     "a1"
+    ],
+    [
+     "Und dein Salon? *Fehlanzeige.*",
+     "a2"
+    ],
+    [
+     "Gebucht wird *bei der Konkurrenz.*",
+     "a3"
+    ]
+   ],
+   "query": "friseur in der nähe",
+   "mode": "missing"
+  },
+  {
+   "type": "list",
+   "lines": [
+    "b1",
+    "b2",
+    "b3"
+   ],
+   "h": [
+    "Das muss *nicht* sein.",
+    "b1"
+   ],
+   "items": [
+    [
+     "Eigene Webseite",
+     "b2",
+     0.0
+    ],
+    [
+     "Google-Profil eingerichtet",
+     "b2",
+     0.55
+    ],
+    [
+     "Kunden finden dich",
+     "b3",
+     0.0
+    ]
+   ]
+  },
+  {
+   "type": "big",
+   "lines": [
+    "c1"
+   ],
+   "h": [
+    "Dein erster Entwurf:",
+    "c1"
+   ],
+   "pill": "KEIN RISIKO",
+   "big": "0 €",
+   "bigAt": [
+    "c1",
+    0.75
+   ],
+   "cap": "100 % KOSTENLOS"
+  },
+  {
+   "type": "end",
+   "lines": [
+    "d1",
+    "d2"
+   ],
+   "cta1": "Lass dich",
+   "cta2": "finden!",
+   "tag": "Webseiten für Betriebe vor Ort."
+  }
+ ]
+}

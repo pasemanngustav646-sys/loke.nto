@@ -1,0 +1,11 @@
+{
+ "caption": "Webseiten für Betriebe vor Ort – zum Festpreis, online in rund 14 Tagen. 📍\nIhr Entwurf ist kostenlos und unverbindlich. Erst wenn er Ihnen gefällt, geht es weiter.\n👉 Link in der Bio\n\n#webdesign #webseite #kleinunternehmen #lokalesbusiness #handwerk #selbstständig #googlebusiness #lokento",
+ "slides": [
+  {"type":"cover","kicker":"Webseiten &amp; Google-Profil","title":"Webseiten<br>für Betriebe<br><i>vor Ort.</i>","facts":["Festpreis","Online in ~14 Tagen","Entwurf kostenlos"]},
+  {"type":"devices","kicker":"Was wir bauen","title":"Eine Seite, die <i>auf dem Handy</i> überzeugt."},
+  {"type":"grid","kicker":"Immer inklusive","title":"Was in <i>jeder</i> Seite steckt.","items":[["Schnell","Kein Baukasten, keine schweren Plugins. Schnelle Seiten werden nicht weggeklickt."],["Fürs Handy gebaut","Anrufen, Route starten, Termin buchen: jeweils ein Tipp."],["Lokal auffindbar","Ort, Leistungen und Google-Profil sauber verknüpft."],["Datenschutz&shy;freundlich","Schriften lokal, keine unnötigen Tracker."]]},
+  {"type":"rows","kicker":"Ablauf","title":"So <i>einfach</i> geht es.","rows":[["Kurzes Gespräch","Telefonisch oder vor Ort. Wir fragen, was Sie anbieten.","20 Min."],["Ihr Entwurf","Kostenlos und auf dem Handy testbar. Verbindlich erst, wenn Sie zufrieden sind.","0 €"],["Online","Domain, E-Mail, Hosting und Google-Profil – erledigen wir.","~14 Tage"]]},
+  {"type":"pricing","kicker":"Pakete","title":"Feste Preise. <i>Keine</i> Überraschungen.","foot":"Alle Preise sind Endpreise.","rows":[["Visitenkarte","Eine Seite mit Kontakt, Karte und Öffnungszeiten. Rechtstexte eingebunden.","690 €","einmalig",""],["Betrieb","Bis zu 6 Unterseiten, Texte von uns, Termin- oder Anfrageformular.","1.290 €","einmalig","am häufigsten gewählt"],["Pflege","Hosting, Updates, Backups, kleine Änderungen. Monatlich kündbar.","69 €","pro Monat",""]]},
+  {"type":"cta","kicker":"Kostenlos &amp; unverbindlich","title":"Ihr Entwurf.<br><i>Kostenlos.</i>","lead":"Sagen Sie uns, um welchen Betrieb es geht. Wir melden uns innerhalb eines Werktags."}
+ ]
+}

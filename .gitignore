@@ -1,0 +1,9 @@
+# Zwischenstände der Videoproduktion
+video/*/
+!video/specs/
+!video/fonts/
+*.mp4
+*.mp3
+mix*.wav
+posts/_build.html
+__pycache__/

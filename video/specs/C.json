@@ -1,0 +1,148 @@
+{
+ "music": {
+  "prog": [
+   [
+    52,
+    59,
+    64,
+    67,
+    71
+   ],
+   [
+    48,
+    55,
+    60,
+    64,
+    71
+   ],
+   [
+    43,
+    55,
+    59,
+    62,
+    67
+   ],
+   [
+    50,
+    57,
+    62,
+    66,
+    69
+   ]
+  ],
+  "bpm": 92,
+  "seed": 37
+ },
+ "lines": [
+  {
+   "id": "a1",
+   "text": "Bäckerei. Werkstatt. Friseur. Praxis. Café.",
+   "gap": 0.3
+  },
+  {
+   "id": "a2",
+   "text": "Egal, welcher Betrieb: Deine Kunden suchen dich zuerst im Internet.",
+   "gap": 0.6
+  },
+  {
+   "id": "b1",
+   "text": "Keine Zeit, dich darum zu kümmern?",
+   "gap": 0.3
+  },
+  {
+   "id": "b2",
+   "text": "Musst du auch nicht. Wir machen das für dich.",
+   "gap": 0.6
+  },
+  {
+   "id": "c1",
+   "text": "Webseiten-Pakete gibt es ab sechshundertneunzig Euro.",
+   "gap": 0.3
+  },
+  {
+   "id": "c2",
+   "text": "Und den Entwurf siehst du vorher, kostenlos.",
+   "gap": 0.6
+  },
+  {
+   "id": "d1",
+   "reuse": "reuse_d1.wav",
+   "text": "Lokento.",
+   "gap": 0.3
+  },
+  {
+   "id": "d2",
+   "reuse": "reuse_d2.wav",
+   "text": "Sichere dir deinen kostenlosen Entwurf: auf lokento.de.",
+   "gap": 0
+  }
+ ],
+ "scenes": [
+  {
+   "type": "ticker",
+   "lines": [
+    "a1",
+    "a2"
+   ],
+   "words": [
+    "Bäckerei",
+    "Werkstatt",
+    "Friseur",
+    "Praxis",
+    "Café"
+   ],
+   "wline": "a1",
+   "h": [
+    "Deine Kunden suchen dich *zuerst im Internet.*",
+    "a2"
+   ]
+  },
+  {
+   "type": "title",
+   "lines": [
+    "b1",
+    "b2"
+   ],
+   "h": [
+    "Keine Zeit?",
+    "b1"
+   ],
+   "sub2": [
+    "Musst du auch nicht. *Wir machen das.*",
+    "b2"
+   ]
+  },
+  {
+   "type": "big",
+   "lines": [
+    "c1",
+    "c2"
+   ],
+   "h": [
+    "Webseiten-Pakete",
+    "c1"
+   ],
+   "pill": "AB",
+   "big": "690 €",
+   "bigAt": [
+    "c1",
+    0.8
+   ],
+   "cap": "Entwurf vorher: kostenlos",
+   "capAt": [
+    "c2",
+    0.3
+   ]
+  },
+  {
+   "type": "end",
+   "lines": [
+    "d1",
+    "d2"
+   ],
+   "cta1": "Sichere dir",
+   "cta2": "deinen Entwurf!",
+   "tag": "Webseiten für Betriebe vor Ort."
+  }
+ ]
+}

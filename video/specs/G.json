@@ -1,0 +1,125 @@
+{
+ "music": {
+  "prog": [
+   [
+    48,
+    55,
+    60,
+    64,
+    67
+   ],
+   [
+    45,
+    52,
+    57,
+    60,
+    64
+   ],
+   [
+    41,
+    53,
+    57,
+    60,
+    64
+   ],
+   [
+    43,
+    55,
+    59,
+    62,
+    67
+   ]
+  ],
+  "bpm": 96,
+  "seed": 71
+ },
+ "lines": [
+  {
+   "id": "a1",
+   "text": "So sieht dein Betrieb bei Google aus, ohne Webseite.",
+   "gap": 0.3
+  },
+  {
+   "id": "a2",
+   "text": "Keine Öffnungszeiten, kein Link, kaum Infos.",
+   "gap": 0.6
+  },
+  {
+   "id": "b1",
+   "text": "Und so sieht er aus, wenn wir uns darum kümmern.",
+   "gap": 0.3
+  },
+  {
+   "id": "b2",
+   "text": "Webseite verknüpft, Öffnungszeiten aktuell, anrufen mit einem Tipp.",
+   "gap": 0.6
+  },
+  {
+   "id": "c1",
+   "text": "Was meinst du: Wen ruft der Kunde an?",
+   "gap": 0.6
+  },
+  {
+   "id": "d1",
+   "reuse": "reuse_d1.wav",
+   "text": "Lokento.",
+   "gap": 0.3
+  },
+  {
+   "id": "d2",
+   "reuse": "reuse_d2.wav",
+   "text": "Sichere dir deinen kostenlosen Entwurf: auf lokento.de.",
+   "gap": 0
+  }
+ ],
+ "scenes": [
+  {
+   "type": "ba",
+   "lines": [
+    "a1",
+    "a2",
+    "b1",
+    "b2"
+   ],
+   "heads": [
+    [
+     "So siehst du *bei Google* aus.",
+     "a1"
+    ],
+    [
+     "Keine Infos. *Kein Link.*",
+     "a2"
+    ],
+    [
+     "Und so *mit Webseite.*",
+     "b1"
+    ],
+    [
+     "Alles da. *Ein Tipp.*",
+     "b2"
+    ]
+   ],
+   "switch": "b1"
+  },
+  {
+   "type": "title",
+   "lines": [
+    "c1"
+   ],
+   "h": [
+    "Wen ruft der Kunde *wohl an?*",
+    "c1"
+   ]
+  },
+  {
+   "type": "end",
+   "lines": [
+    "d1",
+    "d2"
+   ],
+   "cta1": "Mach den",
+   "cta2": "Unterschied!",
+   "tag": "Webseiten für Betriebe vor Ort."
+  }
+ ]
+}

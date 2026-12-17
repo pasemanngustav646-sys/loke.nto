@@ -1,0 +1,70 @@
+# Lokento Social – Arbeitsanweisung für Claude
+
+Dieses Repository ist die Content-Werkstatt von **Lokento** (lokento.de). Lokento baut Webseiten für
+Betriebe vor Ort und richtet ihr Google-Unternehmensprofil ein. Hier entstehen TikToks/Reels
+und Instagram-Beiträge. Jede Woche läuft eine geplante Aufgabe, die neue Inhalte erstellt.
+
+## Wochenablauf (geplante Aufgabe)
+
+1. **Planen:** Lies `weekly/verlauf.md` und wiederhole kein Thema der letzten 6 Wochen.
+   Plane **7 Videos** (TikTok + Instagram Reels, 1 pro Tag) und **2 Instagram-Beiträge** zum Durchwischen
+   (z. B. Dienstag und Freitag). Abwechseln: Szenentypen, Aufhänger, Branchen (Bäckerei, Werkstatt,
+   Friseur, Praxis, Café, Handwerk …).
+2. **Erstellen:**
+   - Videos: `video/<NAME>/spec.json` anlegen (Vorlagen in `video/specs/`), dann
+     `./video/make.sh <NAME> /home/user/out/<woche>/video-<tag>.mp4`.
+     Danach `video/<NAME>/sheet.jpg` ansehen und Layoutfehler beheben (Überlappungen, abgeschnittener Text).
+   - Beiträge: JSON wie `posts/beispiel.json` schreiben, dann
+     `python3 posts/editorial.py <json> /home/user/out/<woche>/beitrag-<n>/`. Bilder ansehen.
+3. **Hochladen der Dateien:** Fertige MP4/PNG als GitHub-Release `woche-JJJJ-WW` an dieses Repository hängen
+   – nur über die REST-API, z. B. `gh api repos/pasemanngustav646-sys/loke.nto/releases -f tag_name=woche-JJJJ-WW -f name=…`,
+   dann die Dateien an die `upload_url` (uploads.github.com) schicken. Nicht ins Git committen (zu groß).
+   Klappt der Release-Upload nicht, die Dateien Gustav per SendUserFile schicken und es ihm sagen. Committe nur `weekly/JJJJ-WW.md`
+   (Plan mit Datum, Uhrzeit, Thema, Bildunterschrift, Hashtags, Release-Links) und ergänze `weekly/verlauf.md`.
+   Push direkt auf `main`.
+4. **Zur Freigabe vorlegen:** Schicke Gustav die Kontaktbögen und den Plan (SendUserFile) und frage, ob die
+   Woche freigegeben ist. **Nichts posten, bevor Gustav ausdrücklich freigegeben hat.**
+5. **Nach Freigabe planen:** Videos über das **Taisly**-Plugin auf TikTok und Instagram Reels einplanen,
+   Beiträge über das **Instagram (Markifact)**-Plugin. Lies vorher jeweils die Skill-Anleitung des Plugins.
+   Standardzeit: täglich 18:00 Uhr (Europe/Berlin). Bei TikTok immer das Label „KI-generierte Inhalte“ setzen.
+   Ist ein Plugin nicht angemeldet, sag Gustav, dass er es in den Konnektor-Einstellungen von claude.ai
+   anmelden muss. Nichts auf anderem Weg posten.
+
+## Feste Fakten (nur diese verwenden, nichts erfinden)
+
+- Pakete (Endpreise, keine USt. nach §19 UStG):
+  - **Visitenkarte 690 € einmalig:** Onepager mit bis zu 5 Abschnitten, Kontakt, Karte, Öffnungszeiten, Rechtstexte, 1 Korrekturrunde
+  - **Betrieb 1.290 € einmalig:** bis 6 Unterseiten, Texte schreiben wir, Termin-/Anfrageformular, Google-Profil eingerichtet, 2 Korrekturrunden, „am häufigsten gewählt“
+  - **Pflege 69 €/Monat**, monatlich kündbar: Hosting, Domain, SSL, Updates, tägliche Backups, Änderungen bis 1 Std./Monat, Google-Profil aktuell halten
+- Ablauf: 20-Minuten-Gespräch (Telefon oder vor Ort) → kostenloser Entwurf, auf dem Handy testbar, verbindlich erst bei Zufriedenheit → online ca. 14 Tage nach dem Gespräch.
+- Nach Bezahlung gehört die Seite dem Kunden; Domain auf seinen Namen, alle Zugänge bei ihm.
+- Keine Fotos nötig (lizenzierte Bilder oder Fototermin). Alte Seite: Inhalte und Domain werden übernommen.
+- Antwort innerhalb eines Werktags.
+- Immer inklusive: schnell (kein Baukasten), fürs Handy gebaut, lokal auffindbar, datenschutzfreundlich, komplett übergeben.
+- **Nicht behaupten:** „Entwurf nach einer Woche“, Gründungsjahr, Kundenzahlen, Bewertungen, Telefonnummer, E-Mail-Adresse, erfundene Kunden.
+  Beispielseiten immer als „Beispielentwurf“ kennzeichnen.
+
+## Sprache und Stimme
+
+- Alles auf **Deutsch**. Videos duzen („du“), Instagram-Beiträge siezen („Sie“, wie die Website).
+- Aussprache: „Lokento“ = „Lo-KEN-to“. Immer „Webseite“, nie „Website“ im gesprochenen Text.
+  „vor Ort“ im Sprechtext vermeiden. Zahlen in Wörtern schreiben, wenn die Stimme sie sprechen soll.
+- Stimme: ElevenLabs, Modell `eleven_turbo_v2_5`, `language_code: de`, Sprecher Bill (Erzähler, `spr`),
+  Sarah (Kundin, `kun`). Der API-Schlüssel wird vom Proxy eingesetzt (`xi-api-key: proxy-injected`) –
+  **niemals einen echten Schlüssel in Dateien schreiben.**
+- Jedes Video endet mit den freigegebenen Aufnahmen `reuse_d1.wav` („Lokento.“) und `reuse_d2.wav`
+  („Sichere dir deinen kostenlosen Entwurf: auf lokento.de.“) und einer `end`-Szene.
+- ElevenLabs-Zeichen sparen: pro Video höchstens ca. 450 Zeichen Sprechtext.
+
+## Gestaltung
+
+- Videos: Stil der Engine (`video/engine.html`), 1080×1920, 25–40 s.
+  Szenentypen und Beispiele: phone (A), list (A, E, J), big (A, C), title (B, …), steps (B), ticker (C, J),
+  chat (E), myth (F), ba = vorher/nachher (G), quiz (H), cards (I), end (alle).
+- Instagram: nur Editorial-Stil aus `posts/editorial.py` (Beige #EAE3D6, Schwarz, Serif; Blau nur im Logo).
+  Folientypen stehen oben in der Datei.
+
+## Bildunterschriften
+
+Kurz, deutsch, mit 5–8 Hashtags, z. B. `#webdesign #webseite #kleinunternehmen #lokalesbusiness
+#handwerk #selbstständig #googlebusiness #lokento`. Immer „Link in der Bio“.

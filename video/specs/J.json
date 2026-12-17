@@ -1,0 +1,128 @@
+{
+ "music": {
+  "prog": [
+   [
+    55,
+    62,
+    67,
+    71,
+    74
+   ],
+   [
+    52,
+    59,
+    64,
+    67,
+    71
+   ],
+   [
+    48,
+    55,
+    60,
+    64,
+    67
+   ],
+   [
+    50,
+    57,
+    62,
+    66,
+    69
+   ]
+  ],
+  "bpm": 96,
+  "seed": 101
+ },
+ "lines": [
+  {
+   "id": "a1",
+   "text": "Deine Webseite. Deine Adresse. Deine Zugänge.",
+   "gap": 0.4
+  },
+  {
+   "id": "a2",
+   "text": "Nach der Bezahlung gehört die Seite dir, auch wenn du später den Anbieter wechselst.",
+   "gap": 0.6
+  },
+  {
+   "id": "b1",
+   "text": "Die Internetadresse läuft auf deinen Namen, und alle Zugänge bekommst du.",
+   "gap": 0.4
+  },
+  {
+   "id": "b2",
+   "text": "Du hast schon eine alte Webseite? Dann übernehmen wir die Inhalte, und deine Adresse bleibt gleich.",
+   "gap": 0.6
+  },
+  {
+   "id": "d1",
+   "reuse": "reuse_d1.wav",
+   "text": "Lokento.",
+   "gap": 0.3
+  },
+  {
+   "id": "d2",
+   "reuse": "reuse_d2.wav",
+   "text": "Sichere dir deinen kostenlosen Entwurf: auf lokento.de.",
+   "gap": 0
+  }
+ ],
+ "scenes": [
+  {
+   "type": "ticker",
+   "lines": [
+    "a1",
+    "a2"
+   ],
+   "label": "BEI UNS GILT",
+   "words": [
+    "Deine Webseite.",
+    "Deine Adresse.",
+    "Deine Zugänge."
+   ],
+   "wline": "a1",
+   "h": [
+    "Nach der Bezahlung *gehört sie dir.*",
+    "a2"
+   ]
+  },
+  {
+   "type": "list",
+   "lines": [
+    "b1",
+    "b2"
+   ],
+   "h": [
+    "Fair geregelt:",
+    "b1"
+   ],
+   "items": [
+    [
+     "Adresse auf deinen Namen",
+     "b1",
+     0.0
+    ],
+    [
+     "Alle Zugänge bei dir",
+     "b1",
+     0.6
+    ],
+    [
+     "Alte Seite? Wir ziehen um",
+     "b2",
+     0.35
+    ]
+   ]
+  },
+  {
+   "type": "end",
+   "lines": [
+    "d1",
+    "d2"
+   ],
+   "cta1": "Deine Seite.",
+   "cta2": "Dein Name!",
+   "tag": "Webseiten für Betriebe vor Ort."
+  }
+ ]
+}

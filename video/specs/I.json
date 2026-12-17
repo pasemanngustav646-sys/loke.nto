@@ -1,0 +1,137 @@
+{
+ "music": {
+  "prog": [
+   [
+    53,
+    60,
+    64,
+    69,
+    72
+   ],
+   [
+    50,
+    57,
+    62,
+    65,
+    69
+   ],
+   [
+    46,
+    58,
+    62,
+    65,
+    70
+   ],
+   [
+    48,
+    55,
+    60,
+    64,
+    67
+   ]
+  ],
+  "bpm": 92,
+  "seed": 91
+ },
+ "lines": [
+  {
+   "id": "a1",
+   "text": "Welche Webseite passt zu deinem Betrieb?",
+   "gap": 0.5
+  },
+  {
+   "id": "p1",
+   "text": "Die Visitenkarte: eine Seite mit allem Wichtigen. Sechshundertneunzig Euro, einmalig.",
+   "gap": 0.45
+  },
+  {
+   "id": "p2",
+   "text": "Das Betriebs-Paket: bis zu sechs Unterseiten, die Texte schreiben wir. Zwölfhundertneunzig Euro.",
+   "gap": 0.45
+  },
+  {
+   "id": "p3",
+   "text": "Und auf Wunsch die Pflege: neunundsechzig Euro im Monat, monatlich kündbar.",
+   "gap": 0.6
+  },
+  {
+   "id": "b1",
+   "text": "Alles Endpreise. Keine Überraschungen.",
+   "gap": 0.6
+  },
+  {
+   "id": "d1",
+   "reuse": "reuse_d1.wav",
+   "text": "Lokento.",
+   "gap": 0.3
+  },
+  {
+   "id": "d2",
+   "reuse": "reuse_d2.wav",
+   "text": "Sichere dir deinen kostenlosen Entwurf: auf lokento.de.",
+   "gap": 0
+  }
+ ],
+ "scenes": [
+  {
+   "type": "cards",
+   "lines": [
+    "a1",
+    "p1",
+    "p2",
+    "p3"
+   ],
+   "h": [
+    "Welches Paket *passt zu dir?*",
+    "a1"
+   ],
+   "items": [
+    [
+     "Visitenkarte",
+     "Eine Seite mit allem Wichtigen",
+     "690 €",
+     "einmalig",
+     "p1",
+     ""
+    ],
+    [
+     "Betrieb",
+     "Bis zu 6 Unterseiten, Texte von uns",
+     "1.290 €",
+     "einmalig",
+     "p2",
+     "AM HÄUFIGSTEN GEWÄHLT"
+    ],
+    [
+     "Pflege",
+     "Hosting, Updates, Änderungen",
+     "69 €",
+     "pro Monat",
+     "p3",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "title",
+   "lines": [
+    "b1"
+   ],
+   "h": [
+    "Alles *Endpreise.*",
+    "b1"
+   ],
+   "sub": "Keine Überraschungen."
+  },
+  {
+   "type": "end",
+   "lines": [
+    "d1",
+    "d2"
+   ],
+   "cta1": "Such dir dein",
+   "cta2": "Paket aus!",
+   "tag": "Webseiten für Betriebe vor Ort."
+  }
+ ]
+}

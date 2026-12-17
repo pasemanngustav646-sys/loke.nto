@@ -1,0 +1,134 @@
+{
+ "music": {
+  "prog": [
+   [
+    52,
+    59,
+    64,
+    67,
+    71
+   ],
+   [
+    49,
+    57,
+    61,
+    64,
+    69
+   ],
+   [
+    45,
+    57,
+    61,
+    64,
+    69
+   ],
+   [
+    47,
+    54,
+    59,
+    63,
+    66
+   ]
+  ],
+  "bpm": 100,
+  "seed": 81
+ },
+ "lines": [
+  {
+   "id": "a1",
+   "text": "Kurzer Test: Braucht dein Betrieb eine Webseite?",
+   "gap": 0.5
+  },
+  {
+   "id": "q1",
+   "text": "Fragen Kunden dich oft nach deinen Öffnungszeiten?",
+   "gap": 0.4
+  },
+  {
+   "id": "q2",
+   "text": "Willst du mehr neue Kunden?",
+   "gap": 0.4
+  },
+  {
+   "id": "q3",
+   "text": "Ist deine Konkurrenz schon online?",
+   "gap": 0.6
+  },
+  {
+   "id": "b1",
+   "text": "Mindestens einmal Ja? Dann wird es Zeit.",
+   "gap": 0.3
+  },
+  {
+   "id": "b2",
+   "text": "Und den ersten Entwurf machen wir kostenlos.",
+   "gap": 0.6
+  },
+  {
+   "id": "d1",
+   "reuse": "reuse_d1.wav",
+   "text": "Lokento.",
+   "gap": 0.3
+  },
+  {
+   "id": "d2",
+   "reuse": "reuse_d2.wav",
+   "text": "Sichere dir deinen kostenlosen Entwurf: auf lokento.de.",
+   "gap": 0
+  }
+ ],
+ "scenes": [
+  {
+   "type": "quiz",
+   "lines": [
+    "a1",
+    "q1",
+    "q2",
+    "q3"
+   ],
+   "h": [
+    "Braucht dein Betrieb *eine Webseite?*",
+    "a1"
+   ],
+   "items": [
+    [
+     "Kunden fragen nach Öffnungszeiten?",
+     "q1"
+    ],
+    [
+     "Du willst mehr neue Kunden?",
+     "q2"
+    ],
+    [
+     "Konkurrenz ist schon online?",
+     "q3"
+    ]
+   ]
+  },
+  {
+   "type": "title",
+   "lines": [
+    "b1",
+    "b2"
+   ],
+   "h": [
+    "Einmal Ja? *Dann wird's Zeit.*",
+    "b1"
+   ],
+   "sub2": [
+    "Der erste Entwurf: *kostenlos.*",
+    "b2"
+   ]
+  },
+  {
+   "type": "end",
+   "lines": [
+    "d1",
+    "d2"
+   ],
+   "cta1": "Zeit für",
+   "cta2": "deine Webseite!",
+   "tag": "Webseiten für Betriebe vor Ort."
+  }
+ ]
+}
