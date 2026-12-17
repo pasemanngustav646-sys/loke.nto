@@ -29,6 +29,15 @@ und Instagram-Beiträge. Jede Woche läuft eine geplante Aufgabe, die neue Inhal
    Standardzeit: täglich 18:00 Uhr (Europe/Berlin). Bei TikTok immer das Label „KI-generierte Inhalte“ setzen.
    Ist ein Plugin nicht angemeldet, sag Gustav, dass er es in den Konnektor-Einstellungen von claude.ai
    anmelden muss. Nichts auf anderem Weg posten.
+   - **Taisly (Videos):** Konten TikTok `lokento.de` (ID `6b2450a126b6792a9254cd0b`) und Instagram `loke.nto`
+     (ID `6b2450b826b6792a9254cd2f`); IDs vorher mit `taisly_platforms_list` prüfen. Taisly liest keine lokalen
+     Dateien: als `videoUrl` den `browser_download_url` des Release-Assets nehmen (Repository ist öffentlich).
+     Zeit über `scheduled` (ISO mit `+01:00`/`+02:00`) setzen, vorher `taisly_posts_validate`.
+     TikTok-Einstellungen: `settings.TikTok.is_aigc: true`, `brand_organic_toggle: true`, `status: PUBLIC_TO_EVERYONE`.
+     Kostenloser Taisly-Tarif erlaubt nur 5 Posts – reicht das Kontingent nicht, Gustav Bescheid geben statt teilweise zu posten.
+   - **Markifact (Beiträge):** Instagram-Konto `loke.nto` (ID `17841464420220197`), Operation `instagram_publish_post`
+     (Karussell). Markifact veröffentlicht **sofort** und kann nicht vorplanen. Deshalb für jeden Beitrag mit
+     `send_later` einen Wecker auf 18:00 Uhr (Europe/Berlin) am Posting-Tag setzen und erst dann veröffentlichen.
 
 ## Feste Fakten (nur diese verwenden, nichts erfinden)
 
