@@ -1,0 +1,59 @@
+{
+ "caption": "Ihre Webseite ist online – und dann? Mit der Pflege kümmern wir uns weiter darum. 📍\n69 € im Monat, monatlich kündbar.\n👉 Link in der Bio\n\n#webdesign #webseite #kleinunternehmen #lokalesbusiness #handwerk #selbstständig #googlebusiness #lokento",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "Nach dem Start",
+   "title": "Online.<br><i>Und dann?</i>",
+   "facts": [
+    "Hosting",
+    "Updates",
+    "Google-Profil"
+   ]
+  },
+  {
+   "type": "grid",
+   "kicker": "Das Pflege-Paket",
+   "title": "Wir kümmern uns <i>weiter.</i>",
+   "items": [
+    [
+     "Hosting &amp; Domain",
+     "Inklusive SSL-Verschlüsselung."
+    ],
+    [
+     "Updates &amp; Backups",
+     "Aktuell gehalten und täglich gesichert."
+    ],
+    [
+     "Änderungen",
+     "Bis zu einer Stunde pro Monat inklusive."
+    ],
+    [
+     "Google-Profil",
+     "Öffnungszeiten und Infos immer aktuell."
+    ]
+   ]
+  },
+  {
+   "type": "pricing",
+   "kicker": "Preis",
+   "title": "Ein fester <i>Monatsbetrag.</i>",
+   "foot": "Alle Preise sind Endpreise.",
+   "rows": [
+    [
+     "Pflege",
+     "Hosting, Domain, SSL, Updates, tägliche Backups, kleine Änderungen, Google-Profil.",
+     "69 €",
+     "pro Monat",
+     "monatlich kündbar"
+    ]
+   ]
+  },
+  {
+   "type": "cta",
+   "kicker": "Kostenlos &amp; unverbindlich",
+   "title": "Ihr Entwurf.<br><i>Kostenlos.</i>",
+   "lead": "Sagen Sie uns, um welchen Betrieb es geht. Wir melden uns innerhalb eines Werktags."
+  }
+ ]
+}

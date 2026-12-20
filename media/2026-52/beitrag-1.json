@@ -1,0 +1,66 @@
+{
+ "caption": "Was brauchen Sie für Ihre neue Webseite? Weniger, als Sie denken. 📍\n20 Minuten Gespräch – Texte, Bilder und Technik übernehmen wir.\n👉 Link in der Bio\n\n#webdesign #webseite #kleinunternehmen #lokalesbusiness #handwerk #selbstständig #googlebusiness #lokento",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "Häufige Frage",
+   "title": "Was müssen<br>Sie <i>mit&shy;bringen?</i>",
+   "facts": [
+    "20 Minuten",
+    "Keine Fotos nötig",
+    "Keine Technik"
+   ]
+  },
+  {
+   "type": "rows",
+   "kicker": "Das genügt",
+   "title": "<i>Weniger</i>, als Sie denken.",
+   "rows": [
+    [
+     "20 Minuten Zeit",
+     "Ein Gespräch am Telefon oder vor Ort. Wir fragen, was Sie anbieten.",
+     "Gespräch"
+    ],
+    [
+     "Keine Fotos",
+     "Wir nutzen lizenzierte Bilder oder kommen für Fotos vorbei.",
+     "Bilder"
+    ],
+    [
+     "Ihre alte Seite?",
+     "Inhalte und Domain übernehmen wir für Sie.",
+     "Umzug"
+    ]
+   ]
+  },
+  {
+   "type": "grid",
+   "kicker": "Den Rest machen wir",
+   "title": "Das <i>erledigen</i> wir.",
+   "items": [
+    [
+     "Texte",
+     "Wir schreiben die Inhalte für Ihre Seite."
+    ],
+    [
+     "Bilder",
+     "Lizenziert oder bei einem Fototermin."
+    ],
+    [
+     "Domain &amp; E-Mail",
+     "Eingerichtet und auf Ihren Namen."
+    ],
+    [
+     "Technik",
+     "Hosting, Sicherheit, Google-Profil."
+    ]
+   ]
+  },
+  {
+   "type": "cta",
+   "kicker": "Kostenlos &amp; unverbindlich",
+   "title": "Ihr Entwurf.<br><i>Kostenlos.</i>",
+   "lead": "Sagen Sie uns, um welchen Betrieb es geht. Wir melden uns innerhalb eines Werktags."
+  }
+ ]
+}

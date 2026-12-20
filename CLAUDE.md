@@ -16,12 +16,13 @@ und Instagram-Beiträge. Jede Woche läuft eine geplante Aufgabe, die neue Inhal
      Danach `video/<NAME>/sheet.jpg` ansehen und Layoutfehler beheben (Überlappungen, abgeschnittener Text).
    - Beiträge: JSON wie `posts/beispiel.json` schreiben, dann
      `python3 posts/editorial.py <json> /home/user/out/<woche>/beitrag-<n>/`. Bilder ansehen.
-3. **Hochladen der Dateien:** Fertige MP4/PNG als GitHub-Release `woche-JJJJ-WW` an dieses Repository hängen
-   – nur über die REST-API, z. B. `gh api repos/pasemanngustav646-sys/loke.nto/releases -f tag_name=woche-JJJJ-WW -f name=…`,
-   dann die Dateien an die `upload_url` (uploads.github.com) schicken. Nicht ins Git committen (zu groß).
-   Klappt der Release-Upload nicht, die Dateien Gustav per SendUserFile schicken und es ihm sagen. Committe nur `weekly/JJJJ-WW.md`
-   (Plan mit Datum, Uhrzeit, Thema, Bildunterschrift, Hashtags, Release-Links) und ergänze `weekly/verlauf.md`.
-   Push direkt auf `main`.
+3. **Hochladen der Dateien:** GitHub-Releases sind aus Claude-Sitzungen gesperrt. Deshalb fertige MP4/PNG
+   (und die Beitrags-JSONs) nach `media/JJJJ-WW/` kopieren und committen. Öffentliche Adresse für Taisly/Markifact:
+   `https://raw.githubusercontent.com/pasemanngustav646-sys/loke.nto/main/media/JJJJ-WW/<datei>` (nach dem Push mit curl prüfen).
+   Außerdem `weekly/JJJJ-WW.md` (Plan mit Datum, Uhrzeit, Thema, Bildunterschrift, Hashtags, Links) anlegen und
+   `weekly/verlauf.md` ergänzen. Push direkt auf `main`. Klappt der Push nicht (Sitzung ohne GitHub-Zugang),
+   Gustav die Dateien per SendUserFile schicken und ihm sagen, dass er das Repo `loke.nto` in den
+   Einstellungen der Routine als Quelle hinzufügen muss.
 4. **Zur Freigabe vorlegen:** Schicke Gustav die Kontaktbögen und den Plan (SendUserFile) und frage, ob die
    Woche freigegeben ist. **Nichts posten, bevor Gustav ausdrücklich freigegeben hat.**
 5. **Nach Freigabe planen:** Videos über das **Taisly**-Plugin auf TikTok und Instagram Reels einplanen,

@@ -17,3 +17,12 @@ Neue Wochen unten anhängen. Themen der letzten 6 Wochen nicht wiederholen.
 | Video | 9 Pakete | Welche Webseite passt? Visitenkarte / Betrieb / Pflege (cards) |
 | Video | 10 Gehört dir | Seite, Domain und Zugänge gehören dem Kunden (ticker, list) |
 | Instagram | Editorial-Beitrag 1 | Vorstellung: Was wir bauen, inklusive, Ablauf, Pakete, Entwurf (posts/beispiel.json) |
+
+## Woche 2026-52 (21.–27.12.)
+
+| Art | Titel | Thema / Szenen |
+|---|---|---|
+| Video | Feiertage – offen oder zu? | Feiertags-Öffnungszeiten auf Webseite + Google-Profil, Pflege 69 € (chat, title, list, big) |
+| Instagram | Was müssen Sie mitbringen? | 20 Min., keine Fotos, alte Seite übernehmen, wir erledigen Texte/Bilder/Domain/Technik |
+| Video | Handy-Test | Eigene Seite auf dem Handy prüfen; bei uns ein Tipp für Anrufen/Route/Termin (title, list) |
+| Instagram | Online. Und dann? | Pflege-Paket: Hosting, Updates, Änderungen, Google-Profil, 69 €/Monat |
