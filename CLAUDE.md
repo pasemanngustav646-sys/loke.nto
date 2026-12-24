@@ -11,9 +11,10 @@ und Instagram-Beiträge. Jede Woche läuft eine geplante Aufgabe, die neue Inhal
    (z. B. Dienstag und Freitag). Abwechseln: Szenentypen, Aufhänger, Branchen (Bäckerei, Werkstatt,
    Friseur, Praxis, Café, Handwerk …).
 2. **Erstellen:**
-   - Videos: `video/<NAME>/spec.json` anlegen (Vorlagen in `video/specs/`), dann
-     `./video/make.sh <NAME> /home/user/out/<woche>/video-<tag>.mp4`.
-     Danach `video/<NAME>/sheet.jpg` ansehen und Layoutfehler beheben (Überlappungen, abgeschnittener Text).
+   - Videos (**Standard seit 24.12.2026: 3D-Stil**, Gustavs Vorgabe „alle Videos nur noch so“):
+     `video3d/<NAME>/spec.json` anlegen (Vorlage `video3d/specs/werkstatt.json`), dann
+     `./video3d/make3d.sh <NAME> /home/user/out/<woche>/video-<tag>.mp4` (Rendern ca. 25 Min. pro Video).
+     Danach `video3d/<NAME>/sheet.jpg` ansehen und Fehler beheben. Der alte 2D-Stil (`video/make.sh`) nur noch auf Wunsch.
    - Beiträge: JSON wie `posts/beispiel.json` schreiben, dann
      `python3 posts/editorial.py <json> /home/user/out/<woche>/beitrag-<n>/`. Bilder ansehen.
 3. **Hochladen der Dateien:** GitHub-Releases sind aus Claude-Sitzungen gesperrt. Deshalb fertige MP4/PNG
@@ -64,11 +65,20 @@ und Instagram-Beiträge. Jede Woche läuft eine geplante Aufgabe, die neue Inhal
   **niemals einen echten Schlüssel in Dateien schreiben.**
 - Jedes Video endet mit den freigegebenen Aufnahmen `reuse_d1.wav` („Lokento.“) und `reuse_d2.wav`
   („Sichere dir deinen kostenlosen Entwurf: auf lokento.de.“) und einer `end`-Szene.
-- ElevenLabs-Zeichen sparen: pro Video höchstens ca. 450 Zeichen Sprechtext.
+- ElevenLabs-Zeichen sparen: pro Video höchstens ca. 550 Zeichen Sprechtext.
 
 ## Gestaltung
 
-- Videos: Stil der Engine (`video/engine.html`), 1080×1920, 25–40 s.
+- Videos (3D, `video3d/engine3d.html`): fotorealistisches Handy über einem Holztisch, warmes Licht, Unschärfe,
+  3D-Objekte (star, pin, warn, magnifier, check, zero = „0 €“), Untertitel Wort für Wort mit farbigen *Schlüsselwörtern*.
+  Aufbau immer als **Kundengeschichte in „du“**: Kunde hat ein Problem → sucht am Handy → findet dich in der Kartenliste →
+  deine alte Webseite (winzige Schrift, alte Fotos, keine Nummer) → zurück → Konkurrenz mit moderner Seite → Anfrage/Anruf →
+  „nicht besser, nur online besser“ → deine Webseite kann das auch → kostenloser Entwurf → Ende (d1/d2).
+  Branche jede Woche wechseln. Betriebsnamen frei erfunden, keine Google-Logos.
+  Bildschirme: `screens.html` (kind: lock, maps, oldsite, newsite, call); Einstellungen: table, lift, float
+  (cam: push, tiltLeft, tiltRight, orbit), split (Du vs Konkurrenz), end. `tempo: 1.08`, `tighten: true`. 1080×1920, 35–45 s.
+  Keine Texte oder Slogans fremder Firmen übernehmen (das Vorbild-Video stammt von einer anderen Agentur).
+- Alter 2D-Stil (`video/engine.html`), nur auf Wunsch:
   Szenentypen und Beispiele: phone (A), list (A, E, J), big (A, C), title (B, …), steps (B), ticker (C, J),
   chat (E), myth (F), ba = vorher/nachher (G), quiz (H), cards (I), end (alle).
 - Instagram: nur Editorial-Stil aus `posts/editorial.py` (Beige #EAE3D6, Schwarz, Serif; Blau nur im Logo).

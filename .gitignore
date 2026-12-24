@@ -11,3 +11,10 @@ __pycache__/
 # Wochen-Medien (öffentlich, für Taisly/Markifact)
 !media/**/*.mp4
 video/*.log
+video3d/*/
+!video3d/lib/
+!video3d/assets/
+!video3d/fonts/
+!video3d/specs/
+video3d/*_stage.html
+video3d/reuse_d*.wav

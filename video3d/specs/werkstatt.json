@@ -1,0 +1,393 @@
+{
+ "music": {
+  "prog": [
+   [
+    50,
+    57,
+    62,
+    65,
+    69
+   ],
+   [
+    46,
+    53,
+    58,
+    62,
+    65
+   ],
+   [
+    48,
+    55,
+    60,
+    64,
+    67
+   ],
+   [
+    45,
+    52,
+    57,
+    60,
+    64
+   ]
+  ],
+  "bpm": 92,
+  "seed": 131
+ },
+ "screens": {
+  "lock": {
+   "kind": "lock",
+   "clock": "8:47",
+   "date": "Samstag, 9. Januar",
+   "note": [
+    "Bordcomputer",
+    "Motorkontrollleuchte: Bitte Werkstatt aufsuchen"
+   ],
+   "noteColor": "#ff9f0a"
+  },
+  "maps": {
+   "kind": "maps",
+   "clock": "8:48",
+   "query": "kfz werkstatt in der nähe",
+   "hl": 0,
+   "results": [
+    {
+     "name": "Kfz-Meister Brandt",
+     "rating": 4.8,
+     "count": 127,
+     "dist": "2,1 km",
+     "open": true,
+     "cat": "Autowerkstatt"
+    },
+    {
+     "name": "Autoservice Krüger",
+     "rating": 4.5,
+     "count": 88,
+     "dist": "3,4 km",
+     "open": true,
+     "cat": "Autowerkstatt"
+    },
+    {
+     "name": "Reifen & Bremse Nord",
+     "rating": 4.2,
+     "count": 41,
+     "dist": "5,0 km",
+     "open": false,
+     "cat": "Reifenservice"
+    }
+   ]
+  },
+  "maps2": {
+   "kind": "maps",
+   "clock": "8:49",
+   "query": "kfz werkstatt in der nähe",
+   "hl": 1,
+   "results": [
+    {
+     "name": "Kfz-Meister Brandt",
+     "rating": 4.8,
+     "count": 127,
+     "dist": "2,1 km",
+     "open": true,
+     "cat": "Autowerkstatt"
+    },
+    {
+     "name": "Autoservice Krüger",
+     "rating": 4.5,
+     "count": 88,
+     "dist": "3,4 km",
+     "open": true,
+     "cat": "Autowerkstatt"
+    },
+    {
+     "name": "Reifen & Bremse Nord",
+     "rating": 4.2,
+     "count": 41,
+     "dist": "5,0 km",
+     "open": false,
+     "cat": "Reifenservice"
+    }
+   ]
+  },
+  "old": {
+   "kind": "oldsite",
+   "clock": "8:48",
+   "title": "KFZ BRANDT",
+   "name": "Kfz-Meister Brandt",
+   "url": "kfz-brandt-online.de"
+  },
+  "comp": {
+   "kind": "newsite",
+   "clock": "8:49",
+   "name": "Autoservice Krüger",
+   "headline": "Panne?<br>Wir helfen sofort.",
+   "open": "Heute geöffnet bis 13:00",
+   "color": "#14324a",
+   "color2": "#08131d",
+   "url": "autoservice-krueger.de",
+   "rating": 4.5,
+   "count": 88
+  },
+  "call": {
+   "kind": "call",
+   "clock": "8:49",
+   "name": "Autoservice Krüger"
+  },
+  "you": {
+   "kind": "newsite",
+   "clock": "8:50",
+   "name": "Kfz-Meister Brandt",
+   "headline": "Ihre Werkstatt.<br>Ehrlich und schnell.",
+   "open": "Heute geöffnet bis 13:00",
+   "color": "#2a1d12",
+   "color2": "#120c07",
+   "accent": "#F4C430",
+   "url": "kfz-brandt.de",
+   "rating": 4.8,
+   "count": 127,
+   "badge": "ENTWURF"
+  }
+ },
+ "lines": [
+  {
+   "id": "a1",
+   "text": "Samstagmorgen. Bei deiner Kundin leuchtet die Motorkontrollleuchte.",
+   "cap": "Samstagmorgen. Bei deiner Kundin leuchtet die *Motorkontrollleuchte.*",
+   "gap": 0.2
+  },
+  {
+   "id": "a2",
+   "text": "Sie greift zum Handy, sucht eine Werkstatt und findet dich.",
+   "cap": "Sie greift zum Handy, sucht eine Werkstatt und *findet dich.*",
+   "gap": 0.2
+  },
+  {
+   "id": "a3",
+   "text": "Vier Komma acht Sterne, ganz in der Nähe.",
+   "cap": "*4,8 Sterne,* ganz in der *Nähe.*",
+   "gap": 0.2
+  },
+  {
+   "id": "b1",
+   "text": "Also tippt sie auf deine Webseite.",
+   "cap": "Also tippt sie auf deine *Webseite.*",
+   "gap": 0.15
+  },
+  {
+   "id": "b2",
+   "text": "Die Schrift ist winzig, die Fotos uralt, und die Telefonnummer findet sie nicht.",
+   "cap": "Die Schrift ist *winzig,* die Fotos *uralt,* und die *Telefonnummer* findet sie nicht.",
+   "gap": 0.2
+  },
+  {
+   "id": "c1",
+   "text": "Also zurück. Nächster Treffer.",
+   "cap": "Also *zurück.* Nächster Treffer.",
+   "gap": 0.15
+  },
+  {
+   "id": "c2",
+   "text": "Da steht sofort: heute geöffnet. Ein Tipp, und das Telefon klingelt.",
+   "cap": "Da steht sofort: *heute geöffnet.* Ein Tipp, und das *Telefon klingelt.*",
+   "gap": 0.15
+  },
+  {
+   "id": "c3",
+   "text": "Bei der Konkurrenz.",
+   "cap": "Bei der *Konkurrenz.*",
+   "gap": 0.2
+  },
+  {
+   "id": "e1",
+   "text": "Nicht, weil die besser schrauben. Sondern weil sie online besser aussehen.",
+   "cap": "Nicht, weil die *besser schrauben.* Sondern weil sie *online* besser aussehen.",
+   "gap": 0.2
+  },
+  {
+   "id": "f1",
+   "text": "Dabei kann deine Webseite das auch.",
+   "cap": "Dabei kann *deine Webseite* das auch.",
+   "gap": 0.2
+  },
+  {
+   "id": "f2",
+   "text": "Und den ersten Entwurf bekommst du kostenlos.",
+   "cap": "Und den ersten Entwurf bekommst du *kostenlos!*",
+   "gap": 0.2
+  },
+  {
+   "id": "d1",
+   "reuse": "reuse_d1.wav",
+   "text": "Lokento.",
+   "cap": "*Lokento.*",
+   "gap": 0.3
+  },
+  {
+   "id": "d2",
+   "reuse": "reuse_d2.wav",
+   "text": "Sichere dir deinen kostenlosen Entwurf: auf lokento.de.",
+   "cap": "Sichere dir deinen *kostenlosen Entwurf:* auf *lokento.de*",
+   "gap": 0
+  }
+ ],
+ "shots": [
+  {
+   "type": "table",
+   "lines": [
+    "a1"
+   ],
+   "screen": "lock",
+   "props": [
+    {
+     "type": "warn",
+     "at": [
+      "a1",
+      0.7
+     ]
+    }
+   ]
+  },
+  {
+   "type": "lift",
+   "lines": [
+    "a2"
+   ],
+   "screen": "lock",
+   "swap": [
+    [
+     "maps",
+     "a2",
+     0.35
+    ]
+   ],
+   "props": [
+    {
+     "type": "pin",
+     "at": [
+      "a2",
+      0.8
+     ]
+    }
+   ]
+  },
+  {
+   "type": "float",
+   "lines": [
+    "a3"
+   ],
+   "screen": "maps",
+   "cam": "tiltLeft",
+   "props": [
+    {
+     "type": "star",
+     "at": [
+      "a3",
+      0.05
+     ]
+    }
+   ]
+  },
+  {
+   "type": "float",
+   "lines": [
+    "b1",
+    "b2"
+   ],
+   "screen": "maps",
+   "swap": [
+    [
+     "old",
+     "b1",
+     0.6
+    ]
+   ],
+   "cam": "push",
+   "props": [
+    {
+     "type": "magnifier",
+     "at": [
+      "b2",
+      0.05
+     ]
+    }
+   ]
+  },
+  {
+   "type": "float",
+   "lines": [
+    "c1",
+    "c2",
+    "c3"
+   ],
+   "screen": "maps2",
+   "swap": [
+    [
+     "comp",
+     "c2",
+     0.05
+    ],
+    [
+     "call",
+     "c2",
+     0.72
+    ]
+   ],
+   "cam": "tiltRight",
+   "props": [
+    {
+     "type": "check",
+     "at": [
+      "c2",
+      0.75
+     ]
+    }
+   ]
+  },
+  {
+   "type": "split",
+   "lines": [
+    "e1"
+   ],
+   "left": "old",
+   "right": "comp",
+   "labels": [
+    "Du",
+    "Konkurrenz"
+   ]
+  },
+  {
+   "type": "float",
+   "lines": [
+    "f1"
+   ],
+   "screen": "you",
+   "cam": "orbit"
+  },
+  {
+   "type": "float",
+   "lines": [
+    "f2"
+   ],
+   "screen": "you",
+   "cam": "push",
+   "props": [
+    {
+     "type": "zero",
+     "at": [
+      "f2",
+      0.55
+     ]
+    }
+   ]
+  },
+  {
+   "type": "end",
+   "lines": [
+    "d1",
+    "d2"
+   ],
+   "tag": "Webseiten für Betriebe vor Ort."
+  }
+ ],
+ "tempo": 1.08,
+ "tighten": true
+}
