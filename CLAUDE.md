@@ -37,7 +37,7 @@ und Instagram-Beiträge. Jede Woche läuft eine geplante Aufgabe, die neue Inhal
      TikTok-Einstellungen: `settings.TikTok.is_aigc: true`, `brand_organic_toggle: true`, `status: PUBLIC_TO_EVERYONE`.
      Kostenloser Taisly-Tarif erlaubt nur 5 Posts – reicht das Kontingent nicht, Gustav Bescheid geben statt teilweise zu posten.
    - **Markifact (Beiträge):** Instagram-Konto `loke.nto` (ID `17841464420220197`), Operation `instagram_publish_post`
-     (Karussell). Markifact veröffentlicht **sofort** und kann nicht vorplanen. Deshalb für jeden Beitrag mit
+     (Karussell, Bilder als **JPEG** – PNG nimmt Instagram nicht; mit `ffmpeg -i x.png -q:v 2 x.jpg` umwandeln und mit committen). Markifact veröffentlicht **sofort** und kann nicht vorplanen. Deshalb für jeden Beitrag mit
      `send_later` einen Wecker auf 18:00 Uhr (Europe/Berlin) am Posting-Tag setzen und erst dann veröffentlichen.
 
 ## Feste Fakten (nur diese verwenden, nichts erfinden)
