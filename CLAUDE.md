@@ -7,8 +7,8 @@ und Instagram-Beiträge. Jede Woche läuft eine geplante Aufgabe, die neue Inhal
 ## Wochenablauf (geplante Aufgabe)
 
 1. **Planen:** Lies `weekly/verlauf.md` und wiederhole kein Thema der letzten 6 Wochen.
-   Plane **7 Videos** (TikTok + Instagram Reels, 1 pro Tag) und **2 Instagram-Beiträge** zum Durchwischen
-   (z. B. Dienstag und Freitag). Abwechseln: Szenentypen, Aufhänger, Branchen (Bäckerei, Werkstatt,
+   Plane **mindestens 3 Videos** im 3D-Stil (Montag, Mittwoch, Freitag, je 13:00 Uhr; TikTok + Instagram Reels
+   in einem Taisly-Post) und **2 Instagram-Beiträge** zum Durchwischen (Dienstag und Donnerstag). Abwechseln: Szenentypen, Aufhänger, Branchen (Bäckerei, Werkstatt,
    Friseur, Praxis, Café, Handwerk …).
 2. **Erstellen:**
    - Videos (**Standard seit 24.12.2026: 3D-Stil**, Gustavs Vorgabe „alle Videos nur noch so“):
@@ -24,16 +24,19 @@ und Instagram-Beiträge. Jede Woche läuft eine geplante Aufgabe, die neue Inhal
    `weekly/verlauf.md` ergänzen. Push direkt auf `main`. Klappt der Push nicht (Sitzung ohne GitHub-Zugang),
    Gustav die Dateien per SendUserFile schicken und ihm sagen, dass er das Repo `loke.nto` in den
    Einstellungen der Routine als Quelle hinzufügen muss.
-4. **Zur Freigabe vorlegen:** Schicke Gustav die Kontaktbögen und den Plan (SendUserFile) und frage, ob die
-   Woche freigegeben ist. **Nichts posten, bevor Gustav ausdrücklich freigegeben hat.**
+4. **Videos selbstständig einplanen** (Gustavs Entscheidung vom 24.12.2026: „lad die eigenständig auf TikTok hoch“):
+   Jedes Video vorher selbst prüfen (Kontaktbogen, Ton, Fakten aus diesem Dokument, keine erfundenen Kunden).
+   Dann ohne Rückfrage über Taisly einplanen (Schritt 5) mit Beschreibung und höchstens 5 Hashtags.
+   Danach Gustav Videos + Plan schicken und sagen, dass er einzelne Posts in der Taisly-App abbrechen kann.
+   **Instagram-Beiträge (Markifact) weiterhin nur nach Gustavs ausdrücklicher Freigabe.**
 5. **Nach Freigabe planen:** Videos über das **Taisly**-Plugin auf TikTok und Instagram Reels einplanen,
    Beiträge über das **Instagram (Markifact)**-Plugin. Lies vorher jeweils die Skill-Anleitung des Plugins.
-   Standardzeit: täglich 18:00 Uhr (Europe/Berlin). Bei TikTok immer das Label „KI-generierte Inhalte“ setzen.
+   Standardzeit: Videos 13:00 Uhr, Beiträge 18:00 Uhr (Europe/Berlin). Bei TikTok immer das Label „KI-generierte Inhalte“ setzen.
    Ist ein Plugin nicht angemeldet, sag Gustav, dass er es in den Konnektor-Einstellungen von claude.ai
    anmelden muss. Nichts auf anderem Weg posten.
    - **Taisly (Videos):** Konten TikTok `lokento.de` (ID `6b2450a126b6792a9254cd0b`) und Instagram `loke.nto`
      (ID `6b2450b826b6792a9254cd2f`); IDs vorher mit `taisly_platforms_list` prüfen. Taisly liest keine lokalen
-     Dateien: als `videoUrl` den `browser_download_url` des Release-Assets nehmen (Repository ist öffentlich).
+     Dateien: als `videoUrl` die raw.githubusercontent-Adresse aus `media/JJJJ-WW/` nehmen (Repository ist öffentlich, vorher mit curl auf 200 prüfen).
      Zeit über `scheduled` (ISO mit `+01:00`/`+02:00`) setzen, vorher `taisly_posts_validate`.
      TikTok-Einstellungen: `settings.TikTok.is_aigc: true`, `brand_organic_toggle: true`, `status: PUBLIC_TO_EVERYONE`.
      Kostenloser Taisly-Tarif erlaubt nur 5 Posts – reicht das Kontingent nicht, Gustav Bescheid geben statt teilweise zu posten.
