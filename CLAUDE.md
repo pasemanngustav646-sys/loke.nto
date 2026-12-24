@@ -76,5 +76,5 @@ und Instagram-Beiträge. Jede Woche läuft eine geplante Aufgabe, die neue Inhal
 
 ## Bildunterschriften
 
-Kurz, deutsch, mit 5–8 Hashtags, z. B. `#webdesign #webseite #kleinunternehmen #lokalesbusiness
-#handwerk #selbstständig #googlebusiness #lokento`. Immer „Link in der Bio“.
+Kurz, deutsch, mit **höchstens 5 Hashtags** (Gustavs Vorgabe, Instagram erlaubt nicht mehr), z. B.
+`#webdesign #webseite #kleinunternehmen #lokalesbusiness #lokento`. Immer „Link in der Bio“.
